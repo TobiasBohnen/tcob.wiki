@@ -12,17 +12,14 @@
     - [**material**](#material)
     - [**shader**](#shader)
     - [**texture**](#texture)
+  - [**helper functions**](#helper-functions)
 
 ## **tcob::audio**
 
 ### **sound**
 
-- **types**
-  - sound [name]
-    - source [file]
-
-- **helper functions**
-  - make_sound_assets [folder]
+- sound [name]
+  - source [file]
 
 ### **sound_font**
 
@@ -31,12 +28,8 @@
 
 ### **stream**
 
-- **types**
-  - stream [name]
-    - source [file]
-
-- **helper functions**
-  - make_stream_assets [folder]
+- stream [name]
+  - source [file]
 
 ## **tcob::gfx**
 
@@ -89,21 +82,23 @@
 
 ### **texture**
 
-- **types**
-  - texture [name]
-    - source { [files|folders|patterns] }
-    - size [size_u]
-    - xy_regions
-      - { [name] = { level, height_in_px, width_in_px, left_in_px, top_in_px }  }
-    - uv_regions
-      - { [name] = { level, rel_height, rel_width, rel_left, rel_top }  }
-    - filtering [default:NearestNeighbor]
-    - wrapping [default:Repeat]
+- texture [name]
+  - source { [files|folders|patterns] }
+  - size [size_u]
+  - xy_regions
+    - { [name] = { level, height_in_px, width_in_px, left_in_px, top_in_px }  }
+  - uv_regions
+    - { [name] = { level, rel_height, rel_width, rel_left, rel_top }  }
+  - filtering [default:NearestNeighbor]
+  - wrapping [default:Repeat]
 
-  - animated_texture [name]
-    - source [file]
-    - filtering [default:NearestNeighbor]
-    - wrapping [default:Repeat]
+- animated_texture [name]
+  - source [file]
+  - filtering [default:NearestNeighbor]
+  - wrapping [default:Repeat]
 
-- **helper functions**
-  - make_texture_assets [folder]
+## **helper functions**
+
+- make_sound_assets [folder]
+- make_stream_assets [folder]
+- make_texture_assets [folder]
