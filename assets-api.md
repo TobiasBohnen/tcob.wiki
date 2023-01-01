@@ -1,46 +1,49 @@
 # **Assets API**
 
 - [**Assets API**](#assets-api)
-  - [**tcob::audio**](#tcobaudio)
-    - [**sound**](#sound)
-    - [**sound\_font**](#sound_font)
-    - [**stream**](#stream)
-  - [**tcob::gfx**](#tcobgfx)
-    - [**cursor**](#cursor)
-    - [**font**](#font)
-    - [**frame\_animation**](#frame_animation)
-    - [**material**](#material)
-    - [**shader**](#shader)
-    - [**texture**](#texture)
-  - [**helper functions**](#helper-functions)
+  - [**Lua**](#lua)
+    - [**tcob::audio**](#tcobaudio)
+      - [**sound**](#sound)
+      - [**sound\_font**](#sound_font)
+      - [**stream**](#stream)
+    - [**tcob::gfx**](#tcobgfx)
+      - [**cursor**](#cursor)
+      - [**font**](#font)
+      - [**frame\_animation**](#frame_animation)
+      - [**material**](#material)
+      - [**shader**](#shader)
+      - [**texture**](#texture)
+    - [**helper functions**](#helper-functions)
 
-## **tcob::audio**
+## **Lua**
 
-### **sound**
+### **tcob::audio**
+
+#### **sound**
 
 - sound [name]
   - source [file]
 
-### **sound_font**
+#### **sound_font**
 
 - sound_font [name]
   - source [file]
 
-### **stream**
+#### **stream**
 
 - stream [name]
   - source [file]
 
-## **tcob::gfx**
+### **tcob::gfx**
 
-### **cursor**
+#### **cursor**
 
 - cursor [name]
   - material [material::name]
   - modes
     - { [texture::regions::name] = { hotspot = [point_i] } }
 
-### **font**
+#### **font**
 
 - font_family [name]
   - fonts
@@ -56,14 +59,14 @@
   - texture_folder [folder]
   - is_default
 
-### **frame_animation**
+#### **frame_animation**
 
 - animation [name]
   - frames { [texture::regions::names] }
   - duration [int]
   - playback_mode [animation_playback_mode]
 
-### **material**
+#### **material**
 
 - material [name]
   - texture [texture::name]
@@ -74,13 +77,13 @@
   - point_size
   - uniforms { name = { type = [uniform::type], value = [uniform::value] }}
 
-### **shader**
+#### **shader**
 
 - shader [name]
   - fragment [file]
   - vertex [file]
 
-### **texture**
+#### **texture**
 
 - texture [name]
   - source { [files|folders|patterns] }
@@ -97,7 +100,7 @@
   - filtering [default:NearestNeighbor]
   - wrapping [default:Repeat]
 
-## **helper functions**
+### **helper functions**
 
 - make_sound_assets [folder]
 - make_stream_assets [folder]
