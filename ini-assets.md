@@ -28,14 +28,14 @@
 ### **stream**
 
 - stream.[name]
-  - source [file]
+  - source = [file]
 
 ## **gfx**
 
 ### **cursor**
 
 - cursor.[name]
-  - material [material::name]
+  - material = [material::name]
   - modes = { [texture::regions::name] = { hotspot = [point_i] } }
 
 ### **font**
