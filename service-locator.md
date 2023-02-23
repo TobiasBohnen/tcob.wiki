@@ -8,3 +8,4 @@ available services:
 - stats
 - command_queue
 - input_system
+- asset_library
