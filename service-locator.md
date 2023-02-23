@@ -7,3 +7,4 @@ available services:
 - logger
 - stats
 - command_queue
+- input_system
