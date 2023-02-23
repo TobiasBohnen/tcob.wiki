@@ -7,6 +7,7 @@ available services:
 - command_queue
 - input_system
 - asset_library
+- platform
 - gfx::render_system
 - audio::audio_system
 - data::config
