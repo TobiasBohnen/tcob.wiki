@@ -75,7 +75,6 @@
 - shader.[name]
   - fragment = [file]
   - vertex = [file]
-  - uniforms = { name = { type = [uniform::type], value = [uniform::value] }}
 
 ### **texture**
 
