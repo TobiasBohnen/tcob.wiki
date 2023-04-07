@@ -41,7 +41,7 @@
 ### **font**
 
 - font_family.[name]
-  - fonts = { [file] = { is_italic = [bool], weight = [font:weight] } }
+  - source = [ttf base name]
 
 - truetype_font.[name]
   - source = [file]
