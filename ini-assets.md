@@ -56,9 +56,7 @@
 ### **frame_animation**
 
 - animation.[name]
-  - frames = { [texture::regions::names] }
-  - duration = [int]
-  - playback_mode = [animation_playback_mode]
+  - frames = [{ name = [texture::regions::names], duration = [int] }]
 
 ### **material**
 
