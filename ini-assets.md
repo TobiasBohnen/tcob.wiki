@@ -2,9 +2,9 @@
 
 - [**Assets**](#assets)
   - [**audio**](#audio)
+    - [**music**](#music)
     - [**sound**](#sound)
     - [**sound\_font**](#sound_font)
-    - [**stream**](#stream)
   - [**gfx**](#gfx)
     - [**cursor**](#cursor)
     - [**font**](#font)
@@ -15,6 +15,11 @@
 
 ## **audio**
 
+### **music**
+
+- music.[name]
+  - source = [file]
+  
 ### **sound**
 
 - sound.[name]
@@ -23,11 +28,6 @@
 ### **sound_font**
 
 - sound_font.[name]
-  - source = [file]
-
-### **stream**
-
-- stream.[name]
   - source = [file]
 
 ## **gfx**
