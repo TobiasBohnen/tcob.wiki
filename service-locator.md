@@ -1,5 +1,3 @@
-# **Service Locator**
-
 available services:
 
 - logger

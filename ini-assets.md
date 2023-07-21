@@ -1,44 +1,29 @@
-# **Assets**
+# **audio**
 
-- [**Assets**](#assets)
-  - [**audio**](#audio)
-    - [**music**](#music)
-    - [**sound**](#sound)
-    - [**sound\_font**](#sound_font)
-  - [**gfx**](#gfx)
-    - [**cursor**](#cursor)
-    - [**font**](#font)
-    - [**frame\_animation**](#frame_animation)
-    - [**material**](#material)
-    - [**shader**](#shader)
-    - [**texture**](#texture)
-
-## **audio**
-
-### **music**
+## **music**
 
 - music.[name]
   - source = [file]
   
-### **sound**
+## **sound**
 
 - sound.[name]
   - source = [file]
 
-### **sound_font**
+## **sound_font**
 
 - sound_font.[name]
   - source = [file]
 
-## **gfx**
+# **gfx**
 
-### **cursor**
+## **cursor**
 
 - cursor.[name]
   - material = [material::name]
   - modes = { [texture::regions::name] = { hotspot = [point_i] } }
 
-### **font**
+## **font**
 
 - font_family.[name]
   - source = [ttf base name]
@@ -53,12 +38,12 @@
   - texture_folder = [folder]
   - is_default = [bool]
 
-### **frame_animation**
+## **frame_animation**
 
 - animation.[name]
   - frames = [{ name = [texture::regions::names], duration = [int] }]
 
-### **material**
+## **material**
 
 - material.[name]
   - texture = [texture::name]
@@ -68,13 +53,13 @@
   - blend_equation = [blend_equation]
   - point_size = [float]
 
-### **shader**
+## **shader**
 
 - shader.[name]
   - fragment = [file]
   - vertex = [file]
 
-### **texture**
+## **texture**
 
 - texture.[name]
   - source = { [files|folders|patterns] }

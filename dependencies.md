@@ -1,25 +1,13 @@
-# Dependencies
-
-- [Dependencies](#dependencies)
-  - [required](#required)
-  - [optional](#optional)
-    - [audio formats](#audio-formats)
-    - [image formats](#image-formats)
-    - [truetype](#truetype)
-    - [scripting](#scripting)
-    - [physics](#physics)
-    - [other](#other)
-
-## required
+# required
 
 - physfs (file I/O)
 - mojoal (audio)
 - miniz (deflate)
 - SDL2 (window, input, audio)
 
-## optional
+# optional
 
-### audio formats
+## audio formats
 
 - TinySoundFont (midi, soundfont)
 - libxmp-lite (module files)
@@ -27,29 +15,29 @@
 - libogg/libtheora/theoraplay (theora)
 - stb_vorbis (vorbis)
 
-### image formats
+## image formats
 
 - QOI
 - WebP
 
-### truetype
+## truetype
 
 - FreeType (ttf)
 - stb_truetype (ttf)
 - libschrift (ttf)
 
-### scripting
+## scripting
 
 - Lua
 - wren
 - Squirrel
   
-### physics
+## physics
 
 - box2d
 - Chipmunk2D
 
-### other
+## other
 
 - glad (OpenGL)
 - sqlite (database)

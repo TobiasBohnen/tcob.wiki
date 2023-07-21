@@ -1,13 +1,4 @@
-# File Formats
-
-- [File Formats](#file-formats)
-  - [image](#image)
-  - [animated\_texture](#animated_texture)
-  - [ini](#ini)
-  - [audio](#audio)
-  - [raster\_font](#raster_font)
-
-## image
+# image
 
 - gif (read)
 - pcx (read)
@@ -17,19 +8,19 @@
 - tga (read, write)
 - webp (read, write)
 
-## animated_texture
+# animated_texture
 
 - gif (read)
 - theora (read)
 - webp (read)
 
-## ini
+# ini
 
 - ini (read, write)
 - json (read, write)
 - bin (read, write)
 
-## audio
+# audio
 
 - wav (read, write)
 - flac (read)
@@ -41,7 +32,7 @@
 - s3m (read)
 - xm (read)
 
-## raster_font
+# raster_font
 
 - ini (read)
 - fnt (read)
