@@ -26,6 +26,7 @@
 - flac (read)
 - mp3 (read)
 - vorbis (read)
+- opus (read)
 - midi (read)
 - it (read)
 - mod (read)

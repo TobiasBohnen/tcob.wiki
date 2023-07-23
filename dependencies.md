@@ -14,6 +14,7 @@
 - dr_libs (flac, mp3, wav)
 - libogg/libtheora/theoraplay (theora)
 - stb_vorbis (vorbis)
+- libopus/opusfile (opus)
 
 ## image formats
 
