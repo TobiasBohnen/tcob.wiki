@@ -8,11 +8,11 @@
 - tga (read, write)
 - webp (read, write)
 
-# animated_texture
+# animated image
 
 - gif (read)
 - theora (read)
-- webp (read)
+- webp (read, write)
 
 # ini
 
