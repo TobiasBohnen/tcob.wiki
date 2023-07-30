@@ -19,6 +19,7 @@
 - ini (read, write)
 - json (read, write)
 - bin (read, write)
+- xml (write)
 
 # audio
 
