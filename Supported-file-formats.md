@@ -19,8 +19,8 @@
 - ini (read, write)
 - json (read, write)
 - bin (read, write)
-- xml (write)
-- yaml (write)
+- xml (read, write)
+- yaml (read, write)
 
 # audio
 
