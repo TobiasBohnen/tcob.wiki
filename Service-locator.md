@@ -3,7 +3,7 @@ available services:
 - logger
 - stats
 - command_queue
-- input_system
+- input::system
 - assets::library
 - platform
 - gfx::render_system
