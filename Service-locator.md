@@ -4,9 +4,9 @@ available services:
 - stats
 - command_queue
 - input_system
-- asset_library
+- assets::library
 - platform
 - gfx::render_system
 - gfx::truetype_font_engine_factory
-- audio::audio_system
+- audio::system
 - data::config_file
