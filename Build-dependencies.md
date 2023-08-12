@@ -41,10 +41,6 @@ CMake option: TCOB_ENABLE_TTF_LIBSCHRIFT
 
 CMake option: 
 
-- wren
-
-CMake option: 
-
 - Squirrel
   
 CMake option: 
