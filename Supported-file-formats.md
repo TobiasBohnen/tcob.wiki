@@ -14,7 +14,7 @@
 - theora (read)
 - webp (read, write)
 
-# ini
+# config
 
 - ini (read, write)
 - json (read, write)
