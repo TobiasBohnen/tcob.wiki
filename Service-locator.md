@@ -11,4 +11,3 @@ available services:
 - stats
 - command_queue
 - platform
-- std::counting_semaphore
