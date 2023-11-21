@@ -27,7 +27,7 @@
 - wav (read, write)
 - flac (read)
 - mp3 (read)
-- vorbis (read)
+- vorbis (read, write)
 - opus (read)
 - midi (read)
 - it (read)
