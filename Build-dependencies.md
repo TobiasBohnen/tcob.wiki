@@ -4,16 +4,17 @@
 - mojoal (audio)
 - miniz (deflate)
 - SDL2 (window, input, audio)
+- utfcpp (utf-8)
 
 # optional
 
 ## audio formats
 
-- TinySoundFont (midi, soundfont)
+- TinySoundFont, stb_vorbis (midi, soundfont)
 - libxmp-lite (module files)
 - dr_libs (flac, mp3, wav)
 - libogg/libtheora/theoraplay (theora)
-- stb_vorbis (vorbis)
+- libvorbis (vorbis)
 - libopus/opusfile (opus)
 
 ## image formats
