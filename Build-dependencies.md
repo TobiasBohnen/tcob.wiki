@@ -15,7 +15,7 @@
 - dr_libs (flac, mp3, wav)
 - libogg/libtheora/theoraplay (theora)
 - libvorbis (vorbis)
-- libopus/opusfile (opus)
+- libopus/opusfile/libopusenc (opus)
 
 ## image formats
 
@@ -40,29 +40,32 @@ CMake option: TCOB_ENABLE_TTF_LIBSCHRIFT
 
 - Lua
 
-CMake option: 
+CMake option: TCOB_ENABLE_ADDON_SCRIPTING_LUA
 
 - Squirrel
   
-CMake option: 
+CMake option: TCOB_ENABLE_ADDON_SCRIPTING_SQUIRREL
 
 ## physics
 
 - box2d
 
-CMake option: 
+CMake option: TCOB_ENABLE_ADDON_PHYSICS_BOX2D
 
 - Chipmunk2D
 
-CMake option: 
+CMake option: TCOB_ENABLE_ADDON_PHYSICS_CHIPMUNK2D
 
 ## other
 
 - glad (OpenGL)
 
-CMake option: 
+CMake option: TCOB_ENABLE_RENDERER_OPENGL45 and TCOB_ENABLE_RENDERER_OPENGLES30 
 
 - sqlite (database)
 
+CMake option: TCOB_ENABLE_ADDON_DATA_SQLITE
+
 - litehtml (html rendering)
-- SDL_net (network)
+
+CMake option: TCOB_ENABLE_ADDON_GFX_LITEHTML

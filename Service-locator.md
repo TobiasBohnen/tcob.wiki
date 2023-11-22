@@ -1,12 +1,12 @@
 available services:
 
-- logger
-- input::system
 - assets::library
-- gfx::render_system
 - audio::system
-- data::config_file
-
-- stats
 - command_queue
+- data::config_file
+- gfx::render_system
+- input::system
+- logger
 - platform
+- stats
+  
