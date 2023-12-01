@@ -35,8 +35,8 @@
 - mod (read)
 - s3m (read)
 - xm (read)
-- bsi (read, write)
-- 
+- bsa (read, write)
+
 # raster_font
 
 - ini (read)
