@@ -7,6 +7,7 @@
 - qoi (read, write)
 - tga (read, write)
 - webp (read, write)
+- bsi (read, write)
 
 # animated image
 
@@ -34,7 +35,8 @@
 - mod (read)
 - s3m (read)
 - xm (read)
-
+- bsi (read, write)
+- 
 # raster_font
 
 - ini (read)
