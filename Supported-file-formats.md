@@ -1,7 +1,7 @@
 # image
 
 - gif (read)
-- pcx (read)
+- pcx (read, write)
 - png (read, write)
 - pnm (read)
 - qoi (read, write)
