@@ -19,7 +19,7 @@
 
 - ini (read, write)
 - json (read, write)
-- bin (read, write)
+- bsd (read, write)
 - xml (read, write)
 - yaml (read, write)
 
