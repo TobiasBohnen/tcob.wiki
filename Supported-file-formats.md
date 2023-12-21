@@ -8,6 +8,7 @@
 - tga (read, write)
 - webp (read, write)
 - bsi (read, write)
+- bmp (read, write)
 
 # animated image
 
