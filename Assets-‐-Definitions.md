@@ -2,15 +2,21 @@
 
 ## **music**
 
+- music.[name] = file
+
 - music.[name]
   - source = [file]
   
 ## **sound**
 
+- sound.[name] = file
+
 - sound.[name]
   - source = [file]
 
 ## **sound_font**
+
+- sound_font.[name] = file
 
 - sound_font.[name]
   - source = [file]
@@ -24,6 +30,8 @@
   - modes = { [texture::regions::name] = { hotspot = [point_i] } }
 
 ## **font**
+
+- font_family.[name] = file
 
 - font_family.[name]
   - source = [ttf base name]
@@ -61,6 +69,8 @@
 
 ## **texture**
 
+- texture.[name] = file
+
 - texture.[name]
   - source = [files|folders|patterns]
   - size = [size_u]
@@ -69,6 +79,8 @@
   - filtering = [texture::filtering]
   - wrapping = [texture::wrapping]
 
+- animated_texture.[name] = file
+- 
 - animated_texture.[name]
   - source = [file]
   - filtering = [texture::filtering]
