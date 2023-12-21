@@ -80,7 +80,7 @@
   - wrapping = [texture::wrapping]
 
 - animated_texture.[name] = file
-- 
+
 - animated_texture.[name]
   - source = [file]
   - filtering = [texture::filtering]
