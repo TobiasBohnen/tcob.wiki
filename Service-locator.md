@@ -1,14 +1,22 @@
-available services:
-
+# core:
 - assets::library
-- audio::system
 - input::system
-- gfx::render_system
-- data::config_file
 - logger
-- platform
-
 - command_queue
 - semaphore
 - stats
+
+# audio:
+- audio::system
+
+# gfx:
+- gfx::render_system
+
+# data:
+- data::config_file
+
+# app:
+- platform
+
+
   
