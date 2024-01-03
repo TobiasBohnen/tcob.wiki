@@ -39,12 +39,10 @@
 - truetype_font.[name]
   - source = [file]
   - size = [int]
-  - is_default = [bool]
 
 - raster_font.[name]
   - source = [file]
   - texture_folder = [folder]
-  - is_default = [bool]
 
 ## **frame_animation**
 
