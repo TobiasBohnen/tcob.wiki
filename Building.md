@@ -8,6 +8,7 @@
 - miniz (deflate)
 - SDL2 (window, input, audio)
 - utfcpp (utf-8)
+- FreeType (ttf)
 
 ## optional
 
@@ -24,12 +25,6 @@
 - libogg/libtheora/theoraplay (theora) | TCOB_ENABLE_FILETYPES_GFX_THEORA
 - QOI | TCOB_ENABLE_FILETYPES_GFX_QOI
 - WebP | TCOB_ENABLE_FILETYPES_GFX_WEBP
-
-### truetype
-
-- FreeType (ttf) | TCOB_ENABLE_TTF_FREETYPE
-- stb_truetype (ttf) | TCOB_ENABLE_TTF_STBTT
-- libschrift (ttf) | TCOB_ENABLE_TTF_LIBSCHRIFT
 
 ### scripting
 

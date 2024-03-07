@@ -30,8 +30,6 @@
 - gfx::animated_image_encoder::factory
 - audio::decoder::factory
 - audio::encoder::factory
-- gfx::truetype_font_engine::factory
 - gfx::raster_font::loader::factory
 - gfx::render_system::factory
-
   
