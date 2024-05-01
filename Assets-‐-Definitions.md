@@ -70,7 +70,7 @@
 - texture.[name] = file
 
 - texture.[name]
-  - source = [files|folders|patterns]
+  - source = file | [files|folders|patterns]
   - size = [size_u]
   - xy_regions = { [name] = { level, height_in_px, width_in_px, left_in_px, top_in_px }  }
   - uv_regions = { [name] = { level, rel_height, rel_width, rel_left, rel_top }  }
