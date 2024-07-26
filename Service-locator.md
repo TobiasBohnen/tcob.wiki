@@ -4,7 +4,6 @@
 - logger
 - command_queue
 - semaphore
-- stats
 
 # audio:
 - audio::system
