@@ -2,7 +2,6 @@
 
 ## core
 
-- assets::library // TODO: remove
 - input::system
 - logger
 - command_queue // TODO: remove
