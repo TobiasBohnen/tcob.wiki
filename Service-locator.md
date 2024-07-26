@@ -1,9 +1,9 @@
 # core:
-- assets::library
+- assets::library // TODO: remove
 - input::system
-- logger
-- command_queue
-- semaphore
+- logger 
+- command_queue // TODO: remove
+- semaphore // TODO: remove
 
 # audio:
 - audio::system
@@ -12,7 +12,7 @@
 - gfx::render_system
 
 # data:
-- data::config_file
+- data::config_file // TODO: remove
 
 # app:
 - platform
