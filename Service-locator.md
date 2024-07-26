@@ -4,8 +4,7 @@
 
 - input::system
 - logger
-- command_queue // TODO: remove
-- semaphore // TODO: remove
+- semaphore
 
 ## audio
 
