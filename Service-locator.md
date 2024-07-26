@@ -1,23 +1,27 @@
-# core:
+# Services
+
+## core
+
 - assets::library // TODO: remove
 - input::system
-- logger 
+- logger
 - command_queue // TODO: remove
 - semaphore // TODO: remove
 
-# audio:
+## audio
+
 - audio::system
 
-# gfx:
+## gfx
+
 - gfx::render_system
 
-# data:
-- data::config_file // TODO: remove
+## app
 
-# app:
 - platform
 
-# factories:
+## factories
+
 - assets::loader_manager::factory
 - data::config::text_reader::factory
 - data::config::text_writer::factory
