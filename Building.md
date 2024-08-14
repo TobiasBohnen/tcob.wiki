@@ -34,7 +34,6 @@
 ### physics
 
 - box2d | TCOB_ENABLE_ADDON_PHYSICS_BOX2D
-- Chipmunk2D | TCOB_ENABLE_ADDON_PHYSICS_CHIPMUNK2D
 
 ### other
 
