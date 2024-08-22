@@ -4,7 +4,7 @@
 
 - input::system
 - logger
-- semaphore
+- task_manager
 
 ## audio
 
