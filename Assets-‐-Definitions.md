@@ -40,10 +40,6 @@
   - source = [file]
   - size = [int]
 
-- raster_font.[name]
-  - source = [file]
-  - texture_folder = [folder]
-
 ## **frame_animation**
 
 - animation.[name]

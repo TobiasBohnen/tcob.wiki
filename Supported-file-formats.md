@@ -1,4 +1,6 @@
-# image
+# File Formats
+
+## image
 
 - gif (read)
 - pcx (read, write)
@@ -10,13 +12,13 @@
 - bsi (read, write)
 - bmp (read, write)
 
-# animated image
+## animated image
 
 - gif (read)
 - theora (read)
 - webp (read, write)
 
-# config
+## config
 
 - ini (read, write)
 - json (read, write)
@@ -24,7 +26,7 @@
 - xml (read, write)
 - yaml (read, write)
 
-# audio
+## audio
 
 - wav (read, write)
 - flac (read)
@@ -37,8 +39,3 @@
 - s3m (read)
 - xm (read)
 - bsa (read, write)
-
-# raster_font
-
-- ini (read)
-- fnt (read)
