@@ -1,51 +1,53 @@
-# **audio**
+# Assets
 
-## **music**
+## audio
+
+### music
 
 - music.[name] = file
 
 - music.[name]
   - source = [file]
   
-## **sound**
+### sound
 
 - sound.[name] = file
 
 - sound.[name]
   - source = [file]
 
-## **sound_font**
+### sound_font
 
 - sound_font.[name] = file
 
 - sound_font.[name]
   - source = [file]
 
-# **gfx**
+## gfx
 
-## **cursor**
+### cursor
 
 - cursor.[name]
   - material = [material::name]
   - modes = { [texture::regions::name] = { hotspot = [point_i] } }
 
-## **font**
+### font
 
 - font_family.[name] = file
 
 - font_family.[name]
   - source = [ttf base name]
 
-- truetype_font.[name]
+- font.[name]
   - source = [file]
   - size = [int]
 
-## **frame_animation**
+### frame_animation
 
 - animation.[name]
   - frames = [{ name = [texture::regions::names], duration = [int] }]
 
-## **material**
+### material
 
 - material.[name]
   - texture = [texture::name]
@@ -55,13 +57,13 @@
   - blend_equation = [blend_equation]
   - point_size = [float]
 
-## **shader**
+### shader
 
 - shader.[name]
   - fragment = [file]
   - vertex = [file]
 
-## **texture**
+### texture
 
 - texture.[name] = file
 
