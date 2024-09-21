@@ -9,6 +9,7 @@
 - SDL2 (window, input, audio)
 - utfcpp (utf-8)
 - FreeType (ttf)
+- earcut (poly_shape)
 
 ## optional
 
