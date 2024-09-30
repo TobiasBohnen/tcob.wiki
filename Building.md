@@ -9,7 +9,8 @@
 - SDL2 (window, input, audio)
 - utfcpp (utf-8)
 - FreeType (ttf)
-- earcut (poly_shape)
+- earcut (polygon triangulation)
+- Clipper2 (polygon clipping)
 
 ## optional
 
