@@ -21,10 +21,10 @@
 ## factories
 
 - assets::loader_manager::factory
-- data::config::text_reader::factory
-- data::config::text_writer::factory
-- data::config::binary_reader::factory
-- data::config::binary_writer::factory
+- data::text_reader::factory
+- data::text_writer::factory
+- data::binary_reader::factory
+- data::binary_writer::factory
 - gfx::image_decoder::factory
 - gfx::image_encoder::factory
 - gfx::animated_image_decoder::factory
