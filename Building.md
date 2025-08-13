@@ -5,8 +5,8 @@
 
 - physfs (file I/O)
 - mojoal (audio)
-- miniz (deflate)
-- SDL2 (window, input, audio)
+- miniz (deflate, crc)
+- SDL3 (window, input, audio)
 - utfcpp (utf-8)
 - FreeType (ttf)
 - earcut (polygon triangulation)
