@@ -31,5 +31,7 @@
 - gfx::animated_image_encoder::factory
 - audio::decoder::factory
 - audio::encoder::factory
+- audio::system::factory
+- input::system::factory
 - gfx::render_system::factory
   
