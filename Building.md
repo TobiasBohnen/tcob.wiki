@@ -25,7 +25,6 @@
 ### image formats
 
 - libogg/libtheora/theoraplay (theora) | TCOB_ENABLE_FILETYPES_GFX_THEORA
-- QOI | TCOB_ENABLE_FILETYPES_GFX_QOI
 - WebP | TCOB_ENABLE_FILETYPES_GFX_WEBP
 
 ### scripting
