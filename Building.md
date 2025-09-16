@@ -30,7 +30,6 @@
 ### scripting
 
 - Lua | TCOB_ENABLE_ADDON_SCRIPTING_LUA
-- Squirrel | TCOB_ENABLE_ADDON_SCRIPTING_SQUIRREL
 
 ### physics
 
