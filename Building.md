@@ -11,6 +11,8 @@
 - FreeType (ttf)
 - earcut (polygon triangulation)
 - Clipper2 (polygon clipping)
+- box2d (physics)
+- Lua (scripting)
 
 ## optional
 
@@ -26,14 +28,6 @@
 
 - libogg/libtheora/theoraplay (theora) | TCOB_ENABLE_FILETYPES_GFX_THEORA
 - WebP | TCOB_ENABLE_FILETYPES_GFX_WEBP
-
-### scripting
-
-- Lua | TCOB_ENABLE_ADDON_SCRIPTING_LUA
-
-### physics
-
-- box2d | TCOB_ENABLE_ADDON_PHYSICS_BOX2D
 
 ### other
 
