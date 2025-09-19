@@ -18,11 +18,10 @@
 
 ### audio formats
 
-- TinySoundFont, stb_vorbis (midi, soundfont) | TCOB_ENABLE_ADDON_AUDIO_TINYSOUNDFONT
+- TinySoundFont (midi, soundfont) | TCOB_ENABLE_ADDON_AUDIO_TINYSOUNDFONT
 - libxmp-lite (module files) | TCOB_ENABLE_FILETYPES_AUDIO_LIBXMP
 - dr_libs (flac, mp3, wav) | TCOB_ENABLE_FILETYPES_AUDIO_DRLIBS
 - libogg/libvorbis (vorbis) | TCOB_ENABLE_FILETYPES_AUDIO_VORBIS
-- libogg/libopus/opusfile/libopusenc (opus) | TCOB_ENABLE_FILETYPES_AUDIO_OPUS
 
 ### image formats
 
