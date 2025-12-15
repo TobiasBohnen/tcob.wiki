@@ -16,6 +16,13 @@
 - sound.[name]
   - source = [file]
 
+### audio_buffer
+
+- audio_buffer.[name] = file
+
+- audio_buffer.[name]
+  - source = [file]
+
 ### sound_font
 
 - sound_font.[name] = file
