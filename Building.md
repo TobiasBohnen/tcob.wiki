@@ -13,6 +13,7 @@
 - Clipper2 (polygon clipping)
 - box2d (physics)
 - Lua (scripting)
+- sqlite (database)
 
 ## optional
 
@@ -31,5 +32,4 @@
 ### other
 
 - glad (OpenGL) | TCOB_ENABLE_RENDERER_OPENGL45 | TCOB_ENABLE_RENDERER_OPENGLES30
-- sqlite (database) | TCOB_ENABLE_ADDON_DATA_SQLITE
 - litehtml (html rendering) | TCOB_ENABLE_ADDON_GFX_LITEHTML
