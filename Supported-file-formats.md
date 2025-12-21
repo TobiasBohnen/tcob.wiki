@@ -17,6 +17,7 @@
 - gif (read)
 - theora (read)
 - webp (read, write)
+- png (read, write)
 
 ## config
 
