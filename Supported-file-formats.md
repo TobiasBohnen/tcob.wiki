@@ -2,7 +2,7 @@
 
 ## image
 
-- gif (read)
+- gif (read, write)
 - pcx (read, write)
 - png (read, write)
 - pnm (read)
@@ -14,7 +14,7 @@
 
 ## animated image
 
-- gif (read)
+- gif (read, write)
 - theora (read)
 - webp (read, write)
 - png (read, write)
