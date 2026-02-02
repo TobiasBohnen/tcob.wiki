@@ -21,6 +21,8 @@
 ## factories
 
 - assets::loader_manager::factory
+- audio::decoder::factory
+- audio::encoder::factory
 - data::text_reader::factory
 - data::text_writer::factory
 - data::binary_reader::factory
@@ -29,8 +31,8 @@
 - gfx::image_encoder::factory
 - gfx::animated_image_decoder::factory
 - gfx::animated_image_encoder::factory
-- audio::decoder::factory
-- audio::encoder::factory
+- gfx::mesh_loader::factory
+
 - audio::system::factory
 - input::system::factory
 - gfx::render_system::factory
