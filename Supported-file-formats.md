@@ -39,3 +39,8 @@
 - s3m (read)
 - xm (read)
 - bsa (read, write)
+
+## mesh
+
+- ply (read)
+- obj (read)
