@@ -27,7 +27,6 @@
 ### image formats
 
 - libogg/libtheora/theoraplay (theora) | TCOB_ENABLE_FILETYPES_GFX_THEORA
-- WebP | TCOB_ENABLE_FILETYPES_GFX_WEBP
 
 ### other
 

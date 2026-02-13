@@ -8,7 +8,6 @@
 - pnm (read)
 - qoi (read, write)
 - tga (read, write)
-- webp (read, write)
 - bsi (read, write)
 - bmp (read, write)
 
@@ -16,7 +15,6 @@
 
 - gif (read, write)
 - theora (read)
-- webp (read, write)
 - png (read, write)
 
 ## config
