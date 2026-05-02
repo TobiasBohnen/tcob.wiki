@@ -4,7 +4,6 @@
 ## required
 
 - physfs (file I/O)
-- mojoal (audio)
 - miniz (deflate, crc)
 - SDL3 (window, input, audio)
 - utfcpp (utf-8)
