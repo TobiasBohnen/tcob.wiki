@@ -30,4 +30,4 @@
 ### other
 
 - glad (OpenGL) | TCOB_ENABLE_RENDERER_OPENGL45 | TCOB_ENABLE_RENDERER_OPENGLES30
-- litehtml (html rendering) | TCOB_ENABLE_ADDON_GFX_LITEHTML
+- litehtml (html rendering)
