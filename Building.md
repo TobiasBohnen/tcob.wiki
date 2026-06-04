@@ -18,7 +18,7 @@
 
 ### audio formats
 
-- TinySoundFont (midi, soundfont) | TCOB_ENABLE_ADDON_AUDIO_TINYSOUNDFONT
+- TinySoundFont (midi, soundfont)
 - libxmp-lite (module files) | TCOB_ENABLE_FILETYPES_AUDIO_LIBXMP
 - dr_libs (flac, mp3, wav) | TCOB_ENABLE_FILETYPES_AUDIO_DRLIBS
 - libogg/libvorbis (vorbis) | TCOB_ENABLE_FILETYPES_AUDIO_VORBIS
