@@ -60,9 +60,13 @@
   - texture = [texture::name]
   - shader = [shader::name]
   - blend_func = { source = [blend_func], destination = [blend_func] }
-  - separate_blend_func = { source_alpha = [blend_func], source_color = [blend_func], destination_alpha = [blend_func] , destination_color = [blend_func] }
+  - separate_blend_func = { src_alpha = [blend_func], src_color = [blend_func], dst_alpha = [blend_func], dst_color = [blend_func] }
   - blend_equation = [blend_equation]
-  - point_size = [float]
+  - color = [color]
+  - stencil_func = [stencil_func]
+  - stencil_op = [stencil_op]
+  - stencil_ref = [int]
+  - passes = [ { ... } ]
 
 ### shader
 
