@@ -49,9 +49,9 @@
   - source = [file]
   - size = [int]
 
-### frame_animation
+### sprite_animation
 
-- animation.[name]
+- sprite_animation.[name]
   - frames = [{ name = [texture::regions::names], duration = [int] }]
 
 ### material
