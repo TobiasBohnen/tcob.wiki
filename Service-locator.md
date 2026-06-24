@@ -36,6 +36,4 @@
 - gfx::animated_image_decoder::factory
 - gfx::animated_image_encoder::factory
 - gfx::mesh_loader::factory
-
-- gfx::render_system::factory
   
