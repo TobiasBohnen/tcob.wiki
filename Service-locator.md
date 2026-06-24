@@ -14,6 +14,10 @@
 
 - gfx::render_system
 
+## io
+
+- io::file_system
+
 ## app
 
 - platform
@@ -33,7 +37,5 @@
 - gfx::animated_image_encoder::factory
 - gfx::mesh_loader::factory
 
-- audio::system::factory
-- input::system::factory
 - gfx::render_system::factory
   
